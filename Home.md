@@ -1,0 +1,1 @@
+Welcome to the PRJ_2607_BorneArcade_LabyrintheVertical wiki!
